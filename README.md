@@ -10,6 +10,7 @@ programs, and malware analysis going past what the press release says.
 | `8x8/8x8_reports.md` | three HackerOne reports against 8x8's Jitsi/JaaS telephony infrastructure — unauthenticated phone authorization, and two issues fixed upstream in Jitsi v9673 and v10532 |
 | `nairaprop/` | full pentest of a Nigerian property platform — 5 exploit chains, 47 findings, in Markdown, PDF and DOCX |
 | `wannacry-research/` | WannaCry analysis focused on what the public account left out: the kill switch as sandbox evasion, the three switch domains, the 59-day patch gap, and the unrecovered per-victim keys |
+| `phishing/smishing_bitly_4AXq5EN.md` | smishing lure using a fake NGN bank-credit SMS and a bit.ly link, traced through two redirects to a two-week-old slots app with NGN bank-withdraw flows; VERIFIED vs UNVERIFIED findings separated |
 
 ## Disclosure status
 
